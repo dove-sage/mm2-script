@@ -1,0 +1,7 @@
+{
+  "package": "platform-mod-config",
+  "target": "Platform",
+  "version": "v3.5.8",
+  "arch": "x86_64",
+  "salt": "7f2a47"
+}
