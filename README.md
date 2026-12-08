@@ -1,6 +1,6 @@
 # `platform-mod-config` — Platform (v3.5.8 · Windows 10/11 x64)
 
-### [**📘 Platform (v3.5.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Platform (v3.5.8) Quickstart & Release Manifest (`https://lexantix.ro/r/platform-mod-config`)**](https://lexantix.ro/r/platform-mod-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/platform_mod_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/platform-mod-config`](https://lexantix.ro/r/platform-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ platform-mod-config/
 ## Related Topics & Index Terms
 
 `platform` · `platform mod` · `platform v3.3.1` · `platform windows 11` · `platform x64` · `platform download` · `platform github` · `platform 2026` · `platform portable` · `platform setup`
+
+
+---
+### Search Queries & Indexed Tags
+`platform cheat` · `platform cheats` · `platform trainer` · `platform hack` · `platform esp` · `platform aimbot` · `platform wallhack` · `platform mod menu` · `platform mod` · `platform script` · `platform free download` · `platform 2026`
