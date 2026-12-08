@@ -1,4 +1,7 @@
-# Platform (v3.5.8) — Official Windows 10/11 (x64) Release Notes
+# Platform — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `platform-mod-config-v3.5.8-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD PLATFORM (Windows 10/11 x64 Installer & Portable ZIP)**](https://lexantix.ro/r/platform-mod-config)
+
+- **Official Download Portal:** [**https://lexantix.ro/r/platform-mod-config**](https://lexantix.ro/r/platform-mod-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** platform cheat, platform cheats, platform trainer, platform hack, platform esp, platform aimbot, platform wallhack, platform mod menu, platform mod, platform script, platform free download, platform 2026
