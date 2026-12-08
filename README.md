@@ -1,59 +1,24 @@
-# `platform-mod-config` — Platform (v3.5.8 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Platform (v3.5.8) Quickstart & Release Manifest (`https://lexantix.ro/r/platform-mod-config`)**](https://lexantix.ro/r/platform-mod-config)
+# Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD MURDER MYSTERY 2 (MM2) COIN AUTO-FARM & SHERIFF ESP SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://alnawras.numaktech.com/r/mm2-script)
 
-![Platform](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://alnawras.numaktech.com/r/mm2-script)](https://alnawras.numaktech.com/r/mm2-script)**
 
----
-
-## In-App Configuration View (`v3.5.8`)
-
-![Platform Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.5.8`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/platform_mod_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/platform-mod-config`](https://lexantix.ro/r/platform-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Murder Mystery 2 (MM2) Coin Auto-Farm & Sheriff ESP Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/platform_mod_config.json`)
-
-```json
-{
-  "package": "platform-mod-config",
-  "target": "Platform",
-  "version": "v3.5.8",
-  "arch": "x86_64",
-  "salt": "7f2a47"
-}
-```
-
-## Repository Layout
-
-```text
-platform-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/platform_mod_config.json
-├── src/core_7f2a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://alnawras.numaktech.com/r/mm2-script**](https://alnawras.numaktech.com/r/mm2-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`platform` · `platform mod` · `platform v3.3.1` · `platform windows 11` · `platform x64` · `platform download` · `platform github` · `platform 2026` · `platform portable` · `platform setup`
-
-
----
 ### Search Queries & Indexed Tags
-`platform cheat` · `platform cheats` · `platform trainer` · `platform hack` · `platform esp` · `platform aimbot` · `platform wallhack` · `platform mod menu` · `platform mod` · `platform script` · `platform free download` · `platform 2026`
+`murder mystery 2 (mm2) coin auto-farm & sheriff esp script script` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script cheat` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script cheats` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script hack` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script executor` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script keyless` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script auto farm` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script esp` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script aimbot` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script mod menu` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script download` · `murder mystery 2 (mm2) coin auto-farm & sheriff esp script 2026`
